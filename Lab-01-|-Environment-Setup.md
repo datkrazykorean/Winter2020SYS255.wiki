@@ -17,3 +17,13 @@
 * The VMs should be on, but you can activate them or reset them from the GUI. Otherwise, just click Launch Remote Console to open it in a new window
 
 * To change the settings for a particular VM, right click and go to edit settings
+
+Terms
+
+PowerShell - An automated task framework specifically for the Windows Operating system. It is different from CMD in the sense that you can script right in the window.
+
+https://www.techopedia.com/definition/25975/powershell
+
+Wks01 - 
+
+RFC1918 - 
