@@ -1,3 +1,3 @@
-Labs
+* Labs
 
    * [[Lab 1]]
