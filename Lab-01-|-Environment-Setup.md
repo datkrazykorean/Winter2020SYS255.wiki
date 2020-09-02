@@ -24,6 +24,14 @@ PowerShell - An automated task framework specifically for the Windows Operating 
 
 https://www.techopedia.com/definition/25975/powershell
 
-Wks01 - 
+Console / Terminal - A combination of a keyboard and some sort of output device, like a monitor or printer, that allows the user to enter and receive data to and from a computer. 
 
-RFC1918 - 
+https://www.merriam-webster.com/dictionary/terminal
+
+RFC1918 - a private address space for devices that can access the internet. These ranges of addresses are good for devices that do not necessarily need to be directly connected to the internet. An example of this might be an IP camera that can broadcast its video on a local network but is not accessible from outside a person's business. The private ranges include:
+
+10.0.0.0 - 10.255.255.255
+172.16.0.0 - 172.31.255.255
+192.168.0.0 - 192.168.255.255
+
+https://help.it.ox.ac.uk/network/rfc1918/index
