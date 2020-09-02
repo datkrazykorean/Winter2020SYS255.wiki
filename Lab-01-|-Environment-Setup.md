@@ -28,7 +28,7 @@ Console / Terminal - A combination of a keyboard and some sort of output device,
 
 https://www.merriam-webster.com/dictionary/terminal
 
-RFC1918 - a private address space for devices that can access the internet. These ranges of addresses are good for devices that do not necessarily need to be directly connected to the internet. An example of this might be an IP camera that can broadcast its video on a local network but is not accessible from outside a person's business. The private ranges include:
+RFC1918 - a private address space for devices that can access the internet. These ranges of addresses are good for devices that do not necessarily need to be directly connected to the internet. Because of this, public IP addresses are not used to describe a device on the network. An example of this might be an IP camera that can broadcast its video on a local network but is not accessible from outside a person's business or VPN. The private ranges include:
 
 10.0.0.0 - 10.255.255.255
 172.16.0.0 - 172.31.255.255
