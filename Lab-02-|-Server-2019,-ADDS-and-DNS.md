@@ -14,4 +14,13 @@ Because the user has been an administrator, the output of "whoami" should have /
 
 To add the Active Directory Domain Service, click on the manage button in the top right corner of Server manager and click "Add Roles and Features". From there, use the wizard to configure until you get to the server roles section. This is where you can add services to this particular server.
 
+Terms:
 
+Active Directory - A system originating in Windows Server that allows network admins to create and manage domains, users and other network objects. This allows a network admin to create groups for users as well and select access controls for individual users or groups of them.
+https://techterms.com/definition/active_directory
+
+Promotion - Refers to making a server into a domain controller. The controller itself controls the domain through domain services like active directory for example.
+Source: Joe Eastman
+
+Forest - A forest basically is a bunch of domain trees (file hierarchy) that do not form a contiguous namespace. All of the trees in the metaphorical forest share similar configurations.
+https://docs.microsoft.com/en-us/windows/win32/ad/forests#:~:text=A%20forest%20is%20a%20set,transitive%20hierarchical%20Kerberos%20trust%20relationships.
