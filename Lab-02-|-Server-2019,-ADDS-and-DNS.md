@@ -13,3 +13,5 @@ Changing the name of the server requires a restart
 Because the user has been an administrator, the output of "whoami" should have /administrator at the end of the name
 
 To add the Active Directory Domain Service, click on the manage button in the top right corner of Server manager and click "Add Roles and Features". From there, use the wizard to configure until you get to the server roles section. This is where you can add services to this particular server.
+
+
