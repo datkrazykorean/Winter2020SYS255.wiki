@@ -18,7 +18,11 @@ After it has been added to the server, you should see a flag in the top right ha
 
 Windows Server does not configure DNS out of the box. To configure DNS manually, right click on the server name in the DNS menu within Server Manager. Then, select DNS Manager.
 
+Naming is important, and making sure you use the correct name is even more important. Make sure that when you are configuring anything that you use the correct hostname and domain.
 
+Understand that every module on the server is going to run through Active Directory. 
+
+The way that this is set up currently is that there is a DNS server inside of the Active Directory. This will make looking up things by name rather than its IP possible on the local server. We already configured the firewall to use the Google DNS (8.8.8.8). Meaning, if the DNS server inside active directory does not find what it is looking for, the request goes then to the firewall which then goes to the Google DNS. This is how you get to internet sites.
 
 Terms:
 
