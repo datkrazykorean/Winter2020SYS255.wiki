@@ -24,6 +24,9 @@ Understand that every module on the server is going to run through Active Direct
 
 The way that this is set up currently is that there is a DNS server inside of the Active Directory. This will make looking up things by name rather than its IP possible on the local server. We already configured the firewall to use the Google DNS (8.8.8.8). Meaning, if the DNS server inside active directory does not find what it is looking for, the request goes then to the firewall which then goes to the Google DNS. This is how you get to internet sites.
 
+You can add a user to a domain by going through the same settings to change the computer name.
+
+
 Terms:
 
 Active Directory - A system originating in Windows Server that allows network admins to create and manage domains, users and other network objects. This allows a network admin to create groups for users as well and select access controls for individual users or groups of them.
