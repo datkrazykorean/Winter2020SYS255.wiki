@@ -36,7 +36,7 @@ Lease: In terms of DHCP, this is to assign an IP address to a machine for a give
 In vi, :w will write to the file all the changes you made. :q will quit the editor. :q! will quit the editor and disregard any changes you made to the file. Finally, :wq will write to the file and then quit the editor.
 
 DHCP, as shown in Wireshark, requires 4 packets to assign an IP address to a machine. The first is:
-DHCP Discover: This packet is fairly empty, but does request from the DHCP server an IP address using UDP.
-DHCP Offer: This packet is sent from the DHCP server to give a possible IP address to the machine
-DHCP Request: This packet is sent from the client machine that takes the offered IP address and requests to lease it.
-DHCP ACK: Assigns the IP to the machine.
+* DHCP Discover: This packet is fairly empty, but does request from the DHCP server an IP address using UDP.
+* DHCP Offer: This packet is sent from the DHCP server to give a possible IP address to the machine
+* DHCP Request: This packet is sent from the client machine that takes the offered IP address and requests to lease it.
+* DHCP ACK: Assigns the IP to the machine.
