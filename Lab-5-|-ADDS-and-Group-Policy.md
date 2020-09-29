@@ -37,9 +37,9 @@ Group Policy Objects (GPOs): A collection of policy settings in an Active Direct
 Source - https://docs.microsoft.com/en-us/previous-versions/windows/desktop/policy/group-policy-objects
 
 Commands:
-gpresult (/scope computer /r): Will show the group policy that is applicable to the one you put in the command.
+* gpresult (/scope computer /r): Will show the group policy that is applicable to the one you put in the command.
 
-gpupdate (/force): updates the group policies for a machine
+* gpupdate (/force): updates the group policies for a machine
 
 +++++++++
 
