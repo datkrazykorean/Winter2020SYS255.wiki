@@ -34,9 +34,17 @@ Make sure in the permissions section, you add just the group that you want acces
 
 In order to map the drive using the Security Group, Sales-Users, you must go to Group Policy Management in AD01. From there, you have to go to Forest: joseph.local>Domains>joseph.local>SYS-255>Groups, and then create a new GPO (Group Policy Object). IN this wizard, name it and then create it. From there, right click and edit the policy. You want to then navigate to User Configuration>Preferences>WIndows Settings>Drive Maps, and then right click to create a new mapped drive. Keep everything at default except for the location of the drive. You should be able to put in the shared location into the location box to map the drive. You also want to change the drive letter to something. In this case, it was S:. After this, click on the common tab at the top of the window and select "Run in logged-on user's security context" and Item-Level targeting. Then, click Targeting. From there, right click and add a targeting item. SInce we are adding the Sales-Users security group, click security group. Map the Sales-Users group and it should be all set. Reset the AD and profit.
 
+You want to make sure that the policy applies to the users and the group at the same time otherwise the policy wont work. This can be done by adding the GPO to the folder with both in it. In this case, SYS-255.
+
+
+
 _**Commands and Terms:**_
 
 **sconfig** - allows the user to set most network configurations including the IP, Subnet Mask, Default Gateway, DNS Server, and the server/host name, within server core.
+
+**gpresult /r** will show the group policy info for the user currently logged in. Here you can see that the policy was applied and the drive has been mapped.
+
+**gpupdate /force** will force the group policies on the AD to update.
 
 **RSAT** - Remote Server Administration Tools - This is a component for Windows Server that allows you to manipulate other computers that also happen to run the same OS.
 
