@@ -10,7 +10,9 @@ From here, you want to use the command "Add-DhcpServerv4Scope". This will open a
 
 Finally, you want to configure the service to work with the DNS server. All you have to do is use the command: "Set-DhcpServerv4OptionalValue -DnsServer 10.0.5.6" to set the DNS server and then the command "Add-DhcpServerInDC -DNSName joseph.local" to configure this correctly.
 
-Once this is all set, you can then go to WKS and reconfigre the network adapter settings to then use DHCP automatically.
+Once this is all set, you can then go to WKS and reconfigre the network adapter settings to then use DHCP automatically. The DNS server setting should still be set to 10.0.5.6
+
+Make sure that DHCP server tools are installed on AD01
 
 Commands:
 
